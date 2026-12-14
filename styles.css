@@ -1,0 +1,59 @@
+:root{
+    --background-color-primario: #101923;
+    --background-color-secundario: #1B2A38;
+    --color-principal-texto: #DCE5ED;
+    --color-secundario-texto: #8293A3;
+    --color-acento: #4DA3D9;
+    --fuente-principal: 'Arial', sans-serif;
+}
+*{
+        box-sizing: border-box;
+}
+
+body{
+    background-color: var(--background-color-primario);
+    color: var(--color-principal-texto);
+    font-family: var(--fuente-principal);
+    margin: 0px;
+    padding: 20px;
+
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: var(--color-principal-texto);
+    font-family: var(--fuente-principal);
+}
+
+header{
+    background-color: var(--background-color-secundario);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main{
+    width:90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding:0;
+}
+
+nav ul a {
+    color: var(--color-secundario-texto);
+    text-decoration: none;
+    transition:color 0.3s ease;
+
+}
+
+nav ul a:hover{
+    color: var(--color-acento); 
+    
+}
