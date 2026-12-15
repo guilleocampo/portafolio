@@ -64,6 +64,14 @@ nav ul a:hover {
 
 }
 
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+}
+
+
 @media (max-width: 768px) {
     header {
         flex-direction: column;
