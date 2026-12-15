@@ -1,3 +1,4 @@
+
 :root {
     --background-color-primario: #101923;
     --background-color-secundario: #1B2A38;
@@ -44,7 +45,7 @@ main {
     margin: 0 auto;
 }
 
-nav ul {
+nav ul, footer ul  {
     display: flex;
     list-style: none;
     gap: 25px;
@@ -52,7 +53,7 @@ nav ul {
     padding: 0;
 }
 
-nav ul a {
+nav ul a , footer ul a {
     color: var(--color-secundario-texto);
     text-decoration: none;
     transition: color 0.3s ease;
@@ -71,6 +72,12 @@ form{
     max-width: 500px;
 }
 
+footer{
+    margin-top: 100px;
+    
+}
+
+
 
 @media (max-width: 768px) {
     header {
@@ -79,7 +86,7 @@ form{
         align-items: start;
     }
 
-    nav ul {
+    nav ul,footer ul {
         flex-direction: column;
         gap: 10px;
     }
