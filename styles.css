@@ -78,6 +78,14 @@ footer {
 
 }
 
+input:focus-visible,
+a:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-acento);
+    outline-offset: 2px;
+}
+
 
 
 @media (max-width: 768px) {
